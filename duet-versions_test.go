@@ -20,7 +20,7 @@ func TestDuetsImplementDuetData(t *testing.T) {
 		&DuetDataMk4Var13{}, &DuetDataMk4Var14{}, &DuetDataMk4Var15{}, &DuetDataMk4Var16{},
 		&DuetDataMk4Var17{}, &DuetDataMk4Var18{}, &DuetDataMk4Var19{}, &DuetDataMk4Var21{},
 		&DuetDataMk4Var22{}, &DuetDataMk4Var23{}, &DuetDataMk4Var24{}, &DuetDataMk4Var25{},
-		&DuetDataMk4Var26{}, nil, &DuetDataMk4Var28{}, &DuetDataMk4Var29{},
+		&DuetDataMk4Var26{}, nil, &DuetDataMk4Var28{}, &DuetDataMk4Var29{}, nil, &DuetDataMk4Var31{},
 	} {
 	}
 
@@ -43,7 +43,7 @@ func TestGetTypeInfo(t *testing.T) {
 		&DuetTypeMk4Var16, &DuetTypeMk4Var17, &DuetTypeMk4Var18, &DuetTypeMk4Var19,
 		nil, &DuetTypeMk4Var21, &DuetTypeMk4Var22,
 		&DuetTypeMk4Var23, &DuetTypeMk4Var24, &DuetTypeMk4Var25,
-		&DuetTypeMk4Var26, nil, &DuetTypeMk4Var28, &DuetTypeMk4Var29,
+		&DuetTypeMk4Var26, nil, &DuetTypeMk4Var28, &DuetTypeMk4Var29, nil, &DuetTypeMk4Var31,
 	} {
 		if duetTypeInstance == nil {
 			continue

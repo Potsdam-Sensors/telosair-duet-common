@@ -138,6 +138,8 @@ func getTypeInfo(hwVer, snsVar uint8) (ret *DuetTypeInfo) {
 			ret = &DuetTypeMk4Var28
 		case 29:
 			ret = &DuetTypeMk4Var29
+		case 31:
+			ret = &DuetTypeMk4Var31
 		}
 	}
 	return
